@@ -4,6 +4,8 @@ Senior Backend & Applied AI Engineer focused on agentic developer tooling, produ
 
 I build coding-agent systems as bounded, inspectable engineering infrastructure: explicit tools, reusable skills, isolated runtimes, multi-model delegation, and evidence-backed verification.
 
+I also run [Dorblu Studio](https://dorblustudio.ru), a small studio building websites, CRM integrations and bots. We make [Пара слов](https://paraslov.dorblustudio.ru), offline Russian live captions for Android and Even G2 glasses.
+
 ## Current focus
 
 - Pi/Pipi runtime and workflow tooling
